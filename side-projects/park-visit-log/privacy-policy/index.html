@@ -65,7 +65,8 @@
             <h2 class="policy-section__title">On-Device Data Storage</h2>
             <p class="policy-section__body">
                 All data you create in Park Visit Log &mdash; including visit logs, dates, notes, photos,
-                wildlife sightings, the names of companions you type, journal pages, wishlists, trips and the
+                wildlife sightings, the cancellation stamps you mark as collected, the names of companions you
+                type, journal pages, wishlists, trips and the
                 parks you plan to visit on them, yearly goals, and achievements &mdash; is stored
                 exclusively on your device, using Apple&rsquo;s SwiftData framework and the app&rsquo;s
                 on-device settings. A companion is only a name you type: the App does not access your
@@ -83,10 +84,20 @@
                 plain-text journal also include your journal pages, and the plain-text journal puts a
                 trip&rsquo;s pages under that trip&rsquo;s name and dates, even for a trip you are still
                 planning; the backup file and the Complete Archive
-                also include your planned trips; and only the Complete Archive includes your photos. When you
+                also include your planned trips; and only the Complete Archive includes your photos. All four
+                also include the cancellation stamps you collected. When you
                 restore a backup or a Complete Archive, or import visits
                 from a spreadsheet, the App reads only the file you choose, on your device, and keeps no copy
-                of that file. Separately, if you back up your iPhone to iCloud or to a computer, that iOS
+                of that file. When you check in at a park, the App can show a Park Day Live Activity on your
+                Lock Screen, in the Dynamic Island and in StandBy until sunset at the park, or until midnight
+                there when no sunset is still to come that day, and for 8 hours at most. It shows the
+                park&rsquo;s name, today&rsquo;s date, a countdown and the sightings on that day&rsquo;s
+                visit, which anyone who can see your iPhone can read without unlocking it, and its buttons can
+                add one of that park&rsquo;s sightings to that visit without unlocking it. It is created and
+                updated only on your device, never through push notifications, and you can turn it off in the
+                App&rsquo;s Settings (Park Day on the Lock Screen) or with iOS&rsquo;s own Live Activities
+                setting for the App, which iOS also asks about on the Lock Screen. Separately, if you back up
+                your iPhone to iCloud or to a computer, that iOS
                 device backup includes the app&rsquo;s data, photos too, as it does for your other apps; it is
                 made by iOS and kept by Apple or on your computer, never by us.
             </p>
@@ -120,7 +131,9 @@
                 include only a park code (e.g., &ldquo;yose&rdquo; for Yosemite) and an API key &mdash;
                 no personal data, device identifiers, or location information is sent. Park information
                 the App receives this way may be kept in a cache on your device, so it can still be
-                shown when you are offline. No other third-party services, analytics platforms, or
+                shown when you are offline. The list of cancellation stamp locations comes from the same API,
+                but it is built into the App, so the App never requests it. No other third-party services,
+                analytics platforms, or
                 advertising networks are used.
             </p>
         </div>
@@ -152,7 +165,12 @@
                 note is used only by the App&rsquo;s Log a Visit widget and by Siri, so they can offer
                 that park without asking for your location, and it stays on your device. Your
                 coordinates are never stored, though the distance and direction together show roughly
-                where you were when the park was found.
+                where you were when the park was found. When you add photos in Log a Visit or Edit Visit, the
+                App reads the date and location saved in each photo, on your device, only to suggest the
+                visit&rsquo;s date or to tell you which park the photos were taken in. A photo&rsquo;s
+                location is never stored or sent, and the copy the App keeps of each photo you add has its
+                date, location and other saved details removed. The App sees only the photos you pick in the
+                system photo picker, whose Options let you leave their location out.
             </p>
         </div>
 
